@@ -10,8 +10,8 @@
 
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
-| 2026-12-18 | T3 : R3 (délai minimal de 2 jours) et R4 (disponibilité vérifiée jour par jour, maximum 120 couverts) | À compléter après le commit T3 | N1-15 à N1-24 : les dix cas réussissent ; un refus ne crée aucune réservation | Relecture personnelle par ETU4626 à effectuer et à noter ici |
-| 2026-12-18 | T4 : campagne complète du niveau 1 et réponses aux trois questions dans `NOTES.md` | À compléter après le commit T4 | N1-01 à N1-24 : tous les résultats correspondent à l'énoncé ; les refus laissent 10 lignes et les acceptations en créent une | Tests techniques terminés.
+| 2026-12-18 | T3 : R3 (délai minimal de 2 jours) et R4 (disponibilité vérifiée jour par jour, maximum 120 couverts) | 94c5f4e | N1-15 à N1-24 : les dix cas réussissent ; un refus ne crée aucune réservation | Relecture personnelle par ETU4626 à effectuer et à noter ici |
+| 2026-12-18 | T4 : campagne complète du niveau 1 et réponses aux trois questions dans `NOTES.md` | 18cabc7 | N1-01 à N1-24 : tous les résultats correspondent à l'énoncé ; les refus laissent 10 lignes et les acceptations en créent une | Tests techniques terminés.
 
 ## Difficultés rencontrées
 
