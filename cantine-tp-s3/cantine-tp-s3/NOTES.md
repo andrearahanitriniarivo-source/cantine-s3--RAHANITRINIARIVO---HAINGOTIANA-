@@ -4,12 +4,12 @@
 
 | | Nom et prénom | Numéro d'étudiant | Identifiant GitHub ou GitLab |
 |---|---|---|---|
-| Étudiant A | | ETU | |
-| Étudiant B | | ETU | |
+| Étudiant A | RAHANITRINIARIVO Valiha Andréa| ETU4761 |
+| Étudiant B |HAINGOTIANA Stéphanie| ETU4626 | 
 
-Adresse du dépôt public : 
+Adresse du dépôt public : -https://github.com/andrearahanitriniarivo-source/cantine-s3--RAHANITRINIARIVO---HAINGOTIANA
 
----
+
 
 ## Aide-mémoire
 
@@ -88,9 +88,6 @@ Cherchez une méthode avec `intdiv` ou avec `%` (le reste de la division), puis 
 
 ### Niveau 1
 
-1. 
-2. 
-3. 
 
 ### Niveau 2
 

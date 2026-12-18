@@ -11,7 +11,7 @@
 | Date | Tâche | Hash du commit | Jeux d'essai vérifiés (numéros) | Relecture croisée (qui a relu, remarque) |
 |---|---|---|---|---|
 | 2026-12-18 | Relecture de T1 d'ETU4761 : route `POST /reserver`, lecture du formulaire, enregistrement avec montant 0 et message de succès ou d'erreur | 4e33e57 | N1-09 et N1-17 : la réservation acceptée apparaît dans la liste avec le montant 0, le statut `confirmee` et la date de réservation `2026-03-02` | Relu par HAINGOTIANA Stephanie (ETU4626) : la date du jour vient bien du champ `date_jour` et non de l'horloge du serveur. La requête d'insertion est préparée. |
-| 2026-12-18 | Relecture de T2 d'ETU4761 : R1 (nom, couverts, menu) et R2 (format, existence, ordre et durée des dates) | À compléter après le commit T2 | N1-01 à N1-14 : les 12 demandes invalides sont refusées par R1 ou R2 sans insertion ; N1-09 et N1-14 sont acceptées | Relu par  moi meme : les contrôles suivent bien l'ordre R1 puis R2. Le cas N1-11 confirme que `2026-02-30` est refusé. |
+| 2026-12-18 | Relecture de T2 d'ETU4761 : R1 (nom, couverts, menu) et R2 (format, existence, ordre et durée des dates) | cd32c6a| N1-01 à N1-14 : les 12 demandes invalides sont refusées par R1 ou R2 sans insertion ; N1-09 et N1-14 sont acceptées | Relu par  moi meme : les contrôles suivent bien l'ordre R1 puis R2. Le cas N1-11 confirme que `2026-02-30` est refusé. |
 
 ## Difficultés rencontrées
 

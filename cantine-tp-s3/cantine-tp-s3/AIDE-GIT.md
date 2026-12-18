@@ -63,7 +63,7 @@ Ouvrez l'adresse du dépôt dans le navigateur : vous devez voir les fichiers du
 ```bash
 git clone https://github.com/<compte>/cantine-s3-....git
 cd cantine-s3-....
-composer install
+composer install        
 php bin/init-db.php
 composer start
 ```
