@@ -17,7 +17,7 @@
 - **Écart signé.** Pour distinguer une date passée d'une date future, le délai utilise `diff()->format('%r%a')`. Le signe permet de refuser le jour même, le lendemain et toute date antérieure.
 - **Disponibilité par jour.** Une période entière ne peut pas être contrôlée avec un seul total. Le code parcourt chaque date de la période et refuse toute la demande dès qu'un jour dépasserait 120 couverts.
 - **Réservations annulées.** La requête contient `statut = 'confirmee'`. Le cas N1-22 confirme que les 50 couverts de la réservation annulée ne sont pas additionnés.
-- **Hash de T3.** Il faudra remplacer la mention « À compléter » par les sept premiers caractères du hash après le commit T3.
+
 
 ## Apprentissages
 
